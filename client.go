@@ -221,7 +221,7 @@ func CreateConn(t *url.URL, dialer *net.Dialer) (ret net.Conn, err error) {
 }
 
 // doUpgrade will attempt to establish a TCP connection and perform the Upgrade Request
-// This will then recieve the response from the upgraded request and return it to the caller
+// This will then receive the response from the upgraded request and return it to the caller
 // This may fail due to unexpected EOF, hence retries are handled at DoUpgrade
 func (c *Conn) doUpgrade(req *http.Request) (*http.Response, error) {
 	log.Tracef("starting doUpgrade internal")
